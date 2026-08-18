@@ -1,0 +1,2 @@
+# PYQSPOTY
+group project
